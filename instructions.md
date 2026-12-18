@@ -12,7 +12,8 @@ only through relays, and this one carries your service's messages and refuses ev
    keys of a service elsewhere. Its dashboard shows them at the bottom of Overview.
 2. Start the service and open the **Operator page** interface. It lists the relay's addresses.
 3. Give the **Relay** interface an address your service can use. A public domain also works for
-   customers' browsers. An onion address needs no domain, only the Tor service.
+   customers' browsers. An onion address needs no domain, but it needs the Tor service, and
+   **Relays through Tor** turned on in deadhop payments' Configure.
 4. In the deadhop dashboard, under **Network › Relays**, add that address. The *Your deadhop
    service* health check turns green once the service is connected.
 

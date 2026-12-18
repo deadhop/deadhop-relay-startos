@@ -45,7 +45,7 @@ addresses without exposing the page. New addresses reach the relay by themselves
 | Address on the Relay interface | Who can use it | What it needs |
 | --- | --- | --- |
 | a public domain (`wss://relay.example.com`) | everyone, customers' browsers included | a domain, and a public gateway in StartOS |
-| an onion address | the service, and clients that use Tor | the Tor service |
+| an onion address | the service, and clients that use Tor | the Tor service, and **Relays through Tor** on in deadhop payments' Configure |
 | `.local` and LAN addresses | browsers on your network that trust your server's certificate | nothing |
 
 The service itself needs one of the first two. On mainnet deadhop connects only to relays with a
