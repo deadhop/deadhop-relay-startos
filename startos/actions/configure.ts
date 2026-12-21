@@ -25,7 +25,10 @@ const inputSpec = InputSpec.of({
             description:
               'Both keys serve customers and operators. The admin key alone keeps only your own administration traffic on this relay.',
             default: 'both',
-            values: { both: 'Customers and operators', admin: 'Operators only' },
+            values: {
+              both: 'Customers and operators',
+              admin: 'Operators only',
+            },
           }),
         }),
       },
