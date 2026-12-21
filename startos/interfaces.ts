@@ -1,10 +1,5 @@
 import { sdk } from './sdk'
-import {
-  operatorPort,
-  relayHostId,
-  relayInterfaceId,
-  relayPort,
-} from './utils'
+import { operatorPort, relayHostId, relayInterfaceId, relayPort } from './utils'
 
 // Two hosts, so that each has its own addresses: the relay may get a public
 // domain while the operator page stays private.

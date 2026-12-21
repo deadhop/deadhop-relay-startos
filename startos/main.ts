@@ -39,8 +39,7 @@ export const main = sdk.setupMain(async ({ effects }) => {
   )
   if (payments) {
     const rootfs = await relay.rootfs
-    const keys =
-      store?.keys === 'payments' ? ['server', 'admin'] : ['admin']
+    const keys = store?.keys === 'payments' ? ['server', 'admin'] : ['admin']
     const entries: string[] = []
     for (const k of keys) {
       // Watched: the relay restarts when the service first publishes its
